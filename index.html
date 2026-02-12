@@ -1,0 +1,29 @@
+<!DOCTYPE HTML>
+<html lang="fr-FR">
+    <head>
+	<meta charset="UTF-8" />
+	<title>Vanilla Hybrid Screens</title>
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" type="text/css" href="css/base.css" />
+        <script src="js/vanilla-hybridscreens.js?v=0.3.0"></script>
+    </head>
+    <body>
+        <h1>Vanilla Hybrid Screens</h1>
+        <p>
+            Current input method is :
+            <span class="visible-keyboard">keyboard</span>
+            <span class="visible-touch">touch</span>
+            <span class="visible-mouse">mouse</span>
+        </p>
+
+        <p>
+            <a href="https://github.com/JavaScriptUtilities/vanillaHybridScreens" rel="noopener">Fork me on GitHub</a>
+        </p>
+
+        <script>
+            vanillaDetectHybridScreens({
+                keyboard: true
+            });
+        </script>
+    </body>
+</html>

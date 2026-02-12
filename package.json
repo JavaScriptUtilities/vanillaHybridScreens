@@ -1,0 +1,17 @@
+{
+    "name": "vanillahybridscreens",
+    "version": "0.3.0",
+    "description": "Detects whether the user is using a mouse, a keyboard or touch screen to navigate and allows you to adapt your UI accordingly.",
+    "main": "js/vanilla-hybridscreens.js",
+    "scripts": {},
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/JavaScriptUtilities/vanillaHybridScreens.git"
+    },
+    "author": "",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/JavaScriptUtilities/vanillaHybridScreens/issues"
+    },
+    "homepage": "https://github.com/JavaScriptUtilities/vanillaHybridScreens#readme"
+}
